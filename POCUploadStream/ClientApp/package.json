@@ -11,10 +11,10 @@
     "react-router-bootstrap": "^0.26.3",
     "react-scripts": "^5.0.1",
     "reactstrap": "^9.2.3",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.7"
   },
   "devDependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "cross-env": "^5.2.1",
     "eslint-plugin-jsx-a11y": "^5.1.1"
   },
